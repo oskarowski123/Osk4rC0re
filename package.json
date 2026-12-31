@@ -1,0 +1,25 @@
+{
+  "name": "dc-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "discord.js": "^14.29.0",
+    "input": "^1.0.1",
+    "telegram": "^2.26.22"
+  },
+  "allowScripts": {
+    "bufferutil": false,
+    "utf-8-validate": false,
+    "core-js": false,
+    "es5-ext": false
+  }
+}
